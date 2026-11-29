@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T12:12:02+09:00",
+  "fetched_at": "2026-11-29T12:13:01+09:00",
   "quotes": {
     "000660": {
       "price": 1111000.0,
@@ -131,11 +131,6 @@
       "currency": "USD",
       "timestamp": "2026-11-28T06:58:40.000+09:00"
     },
-    "OKLO": {
-      "price": 20.87,
-      "currency": "USD",
-      "timestamp": "2026-11-28T06:57:56.000+09:00"
-    },
     "PFE": {
       "price": 28.6,
       "currency": "USD",
@@ -166,20 +161,10 @@
       "currency": "USD",
       "timestamp": "2026-11-28T06:59:58.000+09:00"
     },
-    "STX": {
-      "price": 507.11,
-      "currency": "USD",
-      "timestamp": "2026-11-28T06:59:28.000+09:00"
-    },
     "TSLA": {
       "price": 398.92,
       "currency": "USD",
       "timestamp": "2026-11-28T06:59:59.000+09:00"
-    },
-    "TSM": {
-      "price": 353.0,
-      "currency": "USD",
-      "timestamp": "2026-11-28T06:59:51.000+09:00"
     },
     "VST": {
       "price": 123.0,
@@ -195,6 +180,21 @@
       "price": 37.59,
       "currency": "USD",
       "timestamp": "2026-11-28T06:59:51.000+09:00"
+    },
+    "OKLO": {
+      "price": 20.87,
+      "currency": "USD",
+      "timestamp": "2026-11-28T06:57:56.000+09:00"
+    },
+    "STX": {
+      "price": 507.11,
+      "currency": "USD",
+      "timestamp": "2026-11-28T06:59:28.000+09:00"
+    },
+    "TSM": {
+      "price": 353.0,
+      "currency": "USD",
+      "timestamp": "2026-11-28T06:59:51.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1339.5,
       "mid_rate": 1339.0,
       "basis_point": 4.0,
-      "fetched_at": "2026-11-29T12:12:02+09:00"
+      "fetched_at": "2026-11-29T12:13:01+09:00"
     }
   }
 }
