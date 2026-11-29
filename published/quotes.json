@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T07:52:01+09:00",
+  "fetched_at": "2026-11-30T07:53:02+09:00",
   "quotes": {
     "000660": {
       "price": 1111000.0,
@@ -71,16 +71,6 @@
       "currency": "USD",
       "timestamp": "2026-11-28T06:59:49.000+09:00"
     },
-    "ASML": {
-      "price": 1324.89,
-      "currency": "USD",
-      "timestamp": "2026-11-28T06:59:36.000+09:00"
-    },
-    "CAT": {
-      "price": 562.0,
-      "currency": "USD",
-      "timestamp": "2026-11-28T06:57:23.000+09:00"
-    },
     "GOOGL": {
       "price": 275.96,
       "currency": "USD",
@@ -105,6 +95,11 @@
       "price": 142.5,
       "currency": "USD",
       "timestamp": "2026-11-28T06:59:18.000+09:00"
+    },
+    "MRNA": {
+      "price": 227.74,
+      "currency": "USD",
+      "timestamp": "2026-11-28T06:59:50.000+09:00"
     },
     "MSFT": {
       "price": 496.49,
@@ -146,11 +141,6 @@
       "currency": "USD",
       "timestamp": "2026-11-28T06:58:02.000+09:00"
     },
-    "SMR": {
-      "price": 3.48,
-      "currency": "USD",
-      "timestamp": "2026-11-28T06:59:13.000+09:00"
-    },
     "SNDK": {
       "price": 85.4,
       "currency": "USD",
@@ -181,20 +171,30 @@
       "currency": "USD",
       "timestamp": "2026-11-28T06:59:52.000+09:00"
     },
-    "MRNA": {
-      "price": 227.74,
+    "WDC": {
+      "price": 291.5,
       "currency": "USD",
-      "timestamp": "2026-11-28T06:59:50.000+09:00"
+      "timestamp": "2026-11-28T06:59:41.000+09:00"
+    },
+    "SMR": {
+      "price": 3.48,
+      "currency": "USD",
+      "timestamp": "2026-11-28T06:59:13.000+09:00"
     },
     "ETHA": {
       "price": 37.59,
       "currency": "USD",
       "timestamp": "2026-11-28T06:59:51.000+09:00"
     },
-    "WDC": {
-      "price": 291.5,
+    "ASML": {
+      "price": 1324.89,
       "currency": "USD",
-      "timestamp": "2026-11-28T06:59:41.000+09:00"
+      "timestamp": "2026-11-28T06:59:36.000+09:00"
+    },
+    "CAT": {
+      "price": 562.0,
+      "currency": "USD",
+      "timestamp": "2026-11-28T06:57:23.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1334.3,
       "mid_rate": 1333.8,
       "basis_point": 4.0,
-      "fetched_at": "2026-11-30T07:52:01+09:00"
+      "fetched_at": "2026-11-30T07:53:02+09:00"
     }
   }
 }
