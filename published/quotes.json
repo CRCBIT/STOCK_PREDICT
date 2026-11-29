@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T08:51:02+09:00",
+  "fetched_at": "2026-11-30T08:52:02+09:00",
   "quotes": {
     "000660": {
       "price": 1145000.0,
@@ -81,20 +81,10 @@
       "currency": "USD",
       "timestamp": "2026-11-28T06:57:23.000+09:00"
     },
-    "ETHA": {
-      "price": 37.59,
-      "currency": "USD",
-      "timestamp": "2026-11-28T06:59:51.000+09:00"
-    },
     "GOOGL": {
       "price": 275.96,
       "currency": "USD",
       "timestamp": "2026-11-28T06:59:55.000+09:00"
-    },
-    "IBIT": {
-      "price": 33.84,
-      "currency": "USD",
-      "timestamp": "2026-11-28T06:58:53.000+09:00"
     },
     "KLAC": {
       "price": 140.0,
@@ -120,6 +110,11 @@
       "price": 496.49,
       "currency": "USD",
       "timestamp": "2026-11-28T06:59:50.000+09:00"
+    },
+    "MU": {
+      "price": 645.64,
+      "currency": "USD",
+      "timestamp": "2026-11-28T06:59:56.000+09:00"
     },
     "NVDA": {
       "price": 149.8,
@@ -191,18 +186,23 @@
       "currency": "USD",
       "timestamp": "2026-11-28T06:59:41.000+09:00"
     },
-    "MU": {
-      "price": 645.64,
+    "ETHA": {
+      "price": 37.59,
       "currency": "USD",
-      "timestamp": "2026-11-28T06:59:56.000+09:00"
+      "timestamp": "2026-11-28T06:59:51.000+09:00"
+    },
+    "IBIT": {
+      "price": 33.84,
+      "currency": "USD",
+      "timestamp": "2026-11-28T06:58:53.000+09:00"
     }
   },
   "fx": {
     "usdkrw": {
-      "rate": 1334.1,
-      "mid_rate": 1333.7,
+      "rate": 1334.0,
+      "mid_rate": 1333.55,
       "basis_point": 3.0,
-      "fetched_at": "2026-11-30T08:51:02+09:00"
+      "fetched_at": "2026-11-30T08:52:02+09:00"
     }
   }
 }
