@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T21:08:02+09:00",
+  "fetched_at": "2026-12-06T21:09:02+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -91,11 +91,6 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:59.000+09:00"
     },
-    "KLAC": {
-      "price": 143.28,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:21.000+09:00"
-    },
     "LLY": {
       "price": 1424.5,
       "currency": "USD",
@@ -125,6 +120,11 @@
       "price": 133.62,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:59.000+09:00"
+    },
+    "NVO": {
+      "price": 41.2,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:53:20.000+09:00"
     },
     "OKLO": {
       "price": 19.55,
@@ -186,15 +186,15 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
-    "NVO": {
-      "price": 41.2,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:53:20.000+09:00"
-    },
     "ETHA": {
       "price": 31.5476,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:43.000+09:00"
+    },
+    "KLAC": {
+      "price": 143.28,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:21.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1323.0,
       "mid_rate": 1322.5,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-06T21:08:02+09:00"
+      "fetched_at": "2026-12-06T21:09:02+09:00"
     }
   }
 }
