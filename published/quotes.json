@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T10:12:01+09:00",
+  "fetched_at": "2026-12-06T10:13:02+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -146,11 +146,6 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:44.000+09:00"
     },
-    "SMR": {
-      "price": 3.48,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:54:54.000+09:00"
-    },
     "SNDK": {
       "price": 98.34,
       "currency": "USD",
@@ -186,6 +181,11 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
+    "SMR": {
+      "price": 3.48,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:54:54.000+09:00"
+    },
     "ETHA": {
       "price": 31.5476,
       "currency": "USD",
@@ -202,7 +202,7 @@
       "rate": 1320.9,
       "mid_rate": 1320.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-06T10:12:01+09:00"
+      "fetched_at": "2026-12-06T10:13:02+09:00"
     }
   }
 }
