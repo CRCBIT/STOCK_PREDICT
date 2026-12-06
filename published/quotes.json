@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T21:46:02+09:00",
+  "fetched_at": "2026-12-06T21:47:02+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -61,6 +61,11 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:56.000+09:00"
     },
+    "AMAT": {
+      "price": 315.89,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:06.000+09:00"
+    },
     "AMD": {
       "price": 441.08,
       "currency": "USD",
@@ -75,11 +80,6 @@
       "price": 580.49,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:22.000+09:00"
-    },
-    "ETHA": {
-      "price": 31.5476,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:43.000+09:00"
     },
     "GOOGL": {
       "price": 281.83,
@@ -151,6 +151,11 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:44.000+09:00"
     },
+    "SMR": {
+      "price": 3.48,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:54:54.000+09:00"
+    },
     "SNDK": {
       "price": 98.34,
       "currency": "USD",
@@ -186,15 +191,10 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
-    "SMR": {
-      "price": 3.48,
+    "ETHA": {
+      "price": 31.5476,
       "currency": "USD",
-      "timestamp": "2026-12-05T09:54:54.000+09:00"
-    },
-    "AMAT": {
-      "price": 315.89,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:06.000+09:00"
+      "timestamp": "2026-12-05T09:59:43.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1323.0,
       "mid_rate": 1322.5,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-06T21:46:02+09:00"
+      "fetched_at": "2026-12-06T21:47:02+09:00"
     }
   }
 }
