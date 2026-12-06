@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T21:41:02+09:00",
+  "fetched_at": "2026-12-06T21:42:02+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -56,6 +56,16 @@
       "currency": "KRW",
       "timestamp": "2026-12-04T19:59:59.000+09:00"
     },
+    "AAPL": {
+      "price": 344.95,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:56.000+09:00"
+    },
+    "AMAT": {
+      "price": 315.89,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:06.000+09:00"
+    },
     "AMD": {
       "price": 441.08,
       "currency": "USD",
@@ -66,11 +76,6 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:43.000+09:00"
     },
-    "CAT": {
-      "price": 580.49,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:22.000+09:00"
-    },
     "GOOGL": {
       "price": 281.83,
       "currency": "USD",
@@ -80,6 +85,11 @@
       "price": 24.9,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:59.000+09:00"
+    },
+    "KLAC": {
+      "price": 143.28,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:21.000+09:00"
     },
     "LLY": {
       "price": 1424.5,
@@ -121,11 +131,6 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
-    "PFE": {
-      "price": 28.84,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:52:46.000+09:00"
-    },
     "PLTR": {
       "price": 174.51,
       "currency": "USD",
@@ -150,11 +155,6 @@
       "price": 130.72,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:58.000+09:00"
-    },
-    "STX": {
-      "price": 528.76,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:11.000+09:00"
     },
     "TSLA": {
       "price": 405.31,
@@ -181,20 +181,20 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:58:31.000+09:00"
     },
-    "AAPL": {
-      "price": 344.95,
+    "STX": {
+      "price": 528.76,
       "currency": "USD",
-      "timestamp": "2026-12-05T09:59:56.000+09:00"
+      "timestamp": "2026-12-05T09:59:11.000+09:00"
     },
-    "AMAT": {
-      "price": 315.89,
+    "CAT": {
+      "price": 580.49,
       "currency": "USD",
-      "timestamp": "2026-12-05T09:59:06.000+09:00"
+      "timestamp": "2026-12-05T09:59:22.000+09:00"
     },
-    "KLAC": {
-      "price": 143.28,
+    "PFE": {
+      "price": 28.84,
       "currency": "USD",
-      "timestamp": "2026-12-05T09:59:21.000+09:00"
+      "timestamp": "2026-12-05T09:52:46.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1323.0,
       "mid_rate": 1322.5,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-06T21:41:02+09:00"
+      "fetched_at": "2026-12-06T21:42:02+09:00"
     }
   }
 }
