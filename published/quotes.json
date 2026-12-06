@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T01:25:02+09:00",
+  "fetched_at": "2026-12-07T01:26:01+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -121,6 +121,11 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:59.000+09:00"
     },
+    "NVO": {
+      "price": 41.2,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:53:20.000+09:00"
+    },
     "OKLO": {
       "price": 19.55,
       "currency": "USD",
@@ -181,11 +186,6 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
-    "NVO": {
-      "price": 41.2,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:53:20.000+09:00"
-    },
     "ETHA": {
       "price": 31.5476,
       "currency": "USD",
@@ -202,7 +202,7 @@
       "rate": 1323.0,
       "mid_rate": 1322.5,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-07T01:25:02+09:00"
+      "fetched_at": "2026-12-07T01:26:01+09:00"
     }
   }
 }
