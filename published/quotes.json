@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T12:47:02+09:00",
+  "fetched_at": "2026-12-06T12:48:01+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -86,11 +86,6 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:56.000+09:00"
     },
-    "IBIT": {
-      "price": 24.9,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:59.000+09:00"
-    },
     "KLAC": {
       "price": 143.28,
       "currency": "USD",
@@ -115,11 +110,6 @@
       "price": 446.5,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:50.000+09:00"
-    },
-    "MU": {
-      "price": 710.1,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:59.000+09:00"
     },
     "NVDA": {
       "price": 133.62,
@@ -156,20 +146,10 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:54:54.000+09:00"
     },
-    "SNDK": {
-      "price": 98.34,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:59.000+09:00"
-    },
     "SPCX": {
       "price": 130.72,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:58.000+09:00"
-    },
-    "STX": {
-      "price": 528.76,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:11.000+09:00"
     },
     "TSLA": {
       "price": 405.31,
@@ -178,11 +158,6 @@
     },
     "TSM": {
       "price": 351.77,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:52.000+09:00"
-    },
-    "WDC": {
-      "price": 309.0,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
@@ -195,6 +170,31 @@
       "price": 126.84,
       "currency": "USD",
       "timestamp": "2026-12-05T09:58:31.000+09:00"
+    },
+    "STX": {
+      "price": 528.76,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:11.000+09:00"
+    },
+    "WDC": {
+      "price": 309.0,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:52.000+09:00"
+    },
+    "SNDK": {
+      "price": 98.34,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:59.000+09:00"
+    },
+    "MU": {
+      "price": 710.1,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:59.000+09:00"
+    },
+    "IBIT": {
+      "price": 24.9,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:59.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1323.0,
       "mid_rate": 1322.5,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-06T12:47:02+09:00"
+      "fetched_at": "2026-12-06T12:48:01+09:00"
     }
   }
 }
