@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T21:05:02+09:00",
+  "fetched_at": "2026-12-06T21:06:02+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -86,6 +86,11 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:56.000+09:00"
     },
+    "IBIT": {
+      "price": 24.9,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:59.000+09:00"
+    },
     "KLAC": {
       "price": 143.28,
       "currency": "USD",
@@ -161,6 +166,11 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:58.000+09:00"
     },
+    "STX": {
+      "price": 528.76,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:11.000+09:00"
+    },
     "TSLA": {
       "price": 405.31,
       "currency": "USD",
@@ -185,16 +195,6 @@
       "price": 31.5476,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:43.000+09:00"
-    },
-    "STX": {
-      "price": 528.76,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:11.000+09:00"
-    },
-    "IBIT": {
-      "price": 24.9,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:59.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1323.0,
       "mid_rate": 1322.5,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-06T21:05:02+09:00"
+      "fetched_at": "2026-12-06T21:06:02+09:00"
     }
   }
 }
