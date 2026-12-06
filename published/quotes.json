@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T08:51:02+09:00",
+  "fetched_at": "2026-12-07T08:52:01+09:00",
   "quotes": {
     "000660": {
       "price": 1290000.0,
@@ -91,6 +91,16 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:56.000+09:00"
     },
+    "IBIT": {
+      "price": 24.9,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:59.000+09:00"
+    },
+    "KLAC": {
+      "price": 143.28,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:21.000+09:00"
+    },
     "LLY": {
       "price": 1424.5,
       "currency": "USD",
@@ -110,11 +120,6 @@
       "price": 446.5,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:50.000+09:00"
-    },
-    "MU": {
-      "price": 710.1,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:59.000+09:00"
     },
     "NVDA": {
       "price": 133.62,
@@ -186,23 +191,18 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
-    "IBIT": {
-      "price": 24.9,
+    "MU": {
+      "price": 710.1,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:59.000+09:00"
-    },
-    "KLAC": {
-      "price": 143.28,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:21.000+09:00"
     }
   },
   "fx": {
     "usdkrw": {
-      "rate": 1317.7,
-      "mid_rate": 1317.25,
+      "rate": 1317.6,
+      "mid_rate": 1317.2,
       "basis_point": 3.0,
-      "fetched_at": "2026-12-07T08:51:02+09:00"
+      "fetched_at": "2026-12-07T08:52:01+09:00"
     }
   }
 }
