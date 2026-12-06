@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T18:57:02+09:00",
+  "fetched_at": "2026-12-06T18:58:01+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -86,15 +86,15 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:56.000+09:00"
     },
+    "KLAC": {
+      "price": 143.28,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:21.000+09:00"
+    },
     "LLY": {
       "price": 1424.5,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:53.000+09:00"
-    },
-    "MRK": {
-      "price": 144.56,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:03:01.000+09:00"
     },
     "MRNA": {
       "price": 252.45,
@@ -121,6 +121,11 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:53:20.000+09:00"
     },
+    "OKLO": {
+      "price": 19.55,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:52.000+09:00"
+    },
     "PFE": {
       "price": 28.84,
       "currency": "USD",
@@ -130,11 +135,6 @@
       "price": 174.51,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:53.000+09:00"
-    },
-    "RAM": {
-      "price": 5.02,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:44.000+09:00"
     },
     "SMR": {
       "price": 3.48,
@@ -181,20 +181,20 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:43.000+09:00"
     },
-    "OKLO": {
-      "price": 19.55,
+    "MRK": {
+      "price": 144.56,
       "currency": "USD",
-      "timestamp": "2026-12-05T09:59:52.000+09:00"
+      "timestamp": "2026-12-05T09:03:01.000+09:00"
+    },
+    "RAM": {
+      "price": 5.02,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:44.000+09:00"
     },
     "IBIT": {
       "price": 24.9,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:59.000+09:00"
-    },
-    "KLAC": {
-      "price": 143.28,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:21.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1323.0,
       "mid_rate": 1322.5,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-06T18:57:02+09:00"
+      "fetched_at": "2026-12-06T18:58:01+09:00"
     }
   }
 }
