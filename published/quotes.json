@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T03:15:01+09:00",
+  "fetched_at": "2026-12-07T03:16:01+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -86,6 +86,11 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:56.000+09:00"
     },
+    "IBIT": {
+      "price": 24.9,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:59.000+09:00"
+    },
     "KLAC": {
       "price": 143.28,
       "currency": "USD",
@@ -166,11 +171,6 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
-    "VST": {
-      "price": 126.84,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:58:31.000+09:00"
-    },
     "WDC": {
       "price": 309.0,
       "currency": "USD",
@@ -186,15 +186,15 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:43.000+09:00"
     },
+    "VST": {
+      "price": 126.84,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:58:31.000+09:00"
+    },
     "RAM": {
       "price": 5.02,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:44.000+09:00"
-    },
-    "IBIT": {
-      "price": 24.9,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:59.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1323.0,
       "mid_rate": 1322.5,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-07T03:15:01+09:00"
+      "fetched_at": "2026-12-07T03:16:01+09:00"
     }
   }
 }
