@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T16:08:02+09:00",
+  "fetched_at": "2026-12-06T16:09:02+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -61,15 +61,35 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:56.000+09:00"
     },
+    "AMAT": {
+      "price": 315.89,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:06.000+09:00"
+    },
     "AMD": {
       "price": 441.08,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:51.000+09:00"
     },
+    "ASML": {
+      "price": 1306.5,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:43.000+09:00"
+    },
+    "CAT": {
+      "price": 580.49,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:22.000+09:00"
+    },
     "GOOGL": {
       "price": 281.83,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:56.000+09:00"
+    },
+    "KLAC": {
+      "price": 143.28,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:21.000+09:00"
     },
     "LLY": {
       "price": 1424.5,
@@ -95,6 +115,11 @@
       "price": 133.62,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:59.000+09:00"
+    },
+    "NVO": {
+      "price": 41.2,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:53:20.000+09:00"
     },
     "OKLO": {
       "price": 19.55,
@@ -151,10 +176,10 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:58:31.000+09:00"
     },
-    "NVO": {
-      "price": 41.2,
+    "WDC": {
+      "price": 309.0,
       "currency": "USD",
-      "timestamp": "2026-12-05T09:53:20.000+09:00"
+      "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
     "ETHA": {
       "price": 31.5476,
@@ -166,35 +191,10 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:03:01.000+09:00"
     },
-    "ASML": {
-      "price": 1306.5,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:43.000+09:00"
-    },
-    "WDC": {
-      "price": 309.0,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:52.000+09:00"
-    },
-    "CAT": {
-      "price": 580.49,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:22.000+09:00"
-    },
-    "AMAT": {
-      "price": 315.89,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:06.000+09:00"
-    },
     "IBIT": {
       "price": 24.9,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:59.000+09:00"
-    },
-    "KLAC": {
-      "price": 143.28,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:21.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1323.0,
       "mid_rate": 1322.5,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-06T16:08:02+09:00"
+      "fetched_at": "2026-12-06T16:09:02+09:00"
     }
   }
 }
