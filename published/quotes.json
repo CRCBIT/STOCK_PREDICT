@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T10:26:01+09:00",
+  "fetched_at": "2026-12-06T10:27:02+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -86,11 +86,6 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:56.000+09:00"
     },
-    "IBIT": {
-      "price": 24.9,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:59.000+09:00"
-    },
     "KLAC": {
       "price": 143.28,
       "currency": "USD",
@@ -161,11 +156,6 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:59.000+09:00"
     },
-    "SPCX": {
-      "price": 130.72,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:58.000+09:00"
-    },
     "STX": {
       "price": 528.76,
       "currency": "USD",
@@ -181,28 +171,38 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
+    "VST": {
+      "price": 126.84,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:58:31.000+09:00"
+    },
     "WDC": {
       "price": 309.0,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
+    },
+    "SPCX": {
+      "price": 130.72,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:58.000+09:00"
     },
     "ETHA": {
       "price": 31.5476,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:43.000+09:00"
     },
-    "VST": {
-      "price": 126.84,
+    "IBIT": {
+      "price": 24.9,
       "currency": "USD",
-      "timestamp": "2026-12-05T09:58:31.000+09:00"
+      "timestamp": "2026-12-05T09:59:59.000+09:00"
     }
   },
   "fx": {
     "usdkrw": {
-      "rate": 1322.3,
-      "mid_rate": 1321.8,
+      "rate": 1322.7,
+      "mid_rate": 1322.2,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-06T10:26:01+09:00"
+      "fetched_at": "2026-12-06T10:27:02+09:00"
     }
   }
 }
