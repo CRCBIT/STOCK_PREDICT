@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T05:28:01+09:00",
+  "fetched_at": "2026-12-07T05:29:02+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -66,11 +66,6 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:06.000+09:00"
     },
-    "AMD": {
-      "price": 441.08,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:51.000+09:00"
-    },
     "CAT": {
       "price": 580.49,
       "currency": "USD",
@@ -116,20 +111,10 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:59.000+09:00"
     },
-    "NVO": {
-      "price": 41.2,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:53:20.000+09:00"
-    },
     "OKLO": {
       "price": 19.55,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
-    },
-    "PFE": {
-      "price": 28.84,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:52:46.000+09:00"
     },
     "PLTR": {
       "price": 174.51,
@@ -176,6 +161,11 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
+    "NVO": {
+      "price": 41.2,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:53:20.000+09:00"
+    },
     "ETHA": {
       "price": 31.5476,
       "currency": "USD",
@@ -191,6 +181,16 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:43.000+09:00"
     },
+    "AMD": {
+      "price": 441.08,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:51.000+09:00"
+    },
+    "PFE": {
+      "price": 28.84,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:52:46.000+09:00"
+    },
     "IBIT": {
       "price": 24.9,
       "currency": "USD",
@@ -202,7 +202,7 @@
       "rate": 1323.0,
       "mid_rate": 1322.5,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-07T05:28:01+09:00"
+      "fetched_at": "2026-12-07T05:29:02+09:00"
     }
   }
 }
