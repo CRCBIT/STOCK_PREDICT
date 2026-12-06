@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T08:55:01+09:00",
+  "fetched_at": "2026-12-07T08:56:02+09:00",
   "quotes": {
     "000660": {
       "price": 1290000.0,
@@ -80,11 +80,6 @@
       "price": 580.49,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:22.000+09:00"
-    },
-    "ETHA": {
-      "price": 31.5476,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:43.000+09:00"
     },
     "GOOGL": {
       "price": 281.83,
@@ -195,14 +190,19 @@
       "price": 309.0,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
+    },
+    "ETHA": {
+      "price": 31.5476,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:43.000+09:00"
     }
   },
   "fx": {
     "usdkrw": {
-      "rate": 1317.1,
-      "mid_rate": 1316.75,
-      "basis_point": 3.0,
-      "fetched_at": "2026-12-07T08:55:01+09:00"
+      "rate": 1317.2,
+      "mid_rate": 1316.9,
+      "basis_point": 2.0,
+      "fetched_at": "2026-12-07T08:56:02+09:00"
     }
   }
 }
