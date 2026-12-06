@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T10:15:01+09:00",
+  "fetched_at": "2026-12-06T10:16:01+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -61,6 +61,11 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:56.000+09:00"
     },
+    "AMAT": {
+      "price": 315.89,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:06.000+09:00"
+    },
     "AMD": {
       "price": 441.08,
       "currency": "USD",
@@ -71,10 +76,10 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:43.000+09:00"
     },
-    "ETHA": {
-      "price": 31.5476,
+    "CAT": {
+      "price": 580.49,
       "currency": "USD",
-      "timestamp": "2026-12-05T09:59:43.000+09:00"
+      "timestamp": "2026-12-05T09:59:22.000+09:00"
     },
     "GOOGL": {
       "price": 281.83,
@@ -110,11 +115,6 @@
       "price": 41.2,
       "currency": "USD",
       "timestamp": "2026-12-05T09:53:20.000+09:00"
-    },
-    "OKLO": {
-      "price": 19.55,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
     "PFE": {
       "price": 28.84,
@@ -171,20 +171,20 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
+    "ETHA": {
+      "price": 31.5476,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:43.000+09:00"
+    },
+    "OKLO": {
+      "price": 19.55,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:52.000+09:00"
+    },
     "MRK": {
       "price": 144.56,
       "currency": "USD",
       "timestamp": "2026-12-05T09:03:01.000+09:00"
-    },
-    "CAT": {
-      "price": 580.49,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:22.000+09:00"
-    },
-    "AMAT": {
-      "price": 315.89,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:06.000+09:00"
     },
     "IBIT": {
       "price": 24.9,
@@ -202,7 +202,7 @@
       "rate": 1320.9,
       "mid_rate": 1320.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-06T10:15:01+09:00"
+      "fetched_at": "2026-12-06T10:16:01+09:00"
     }
   }
 }
