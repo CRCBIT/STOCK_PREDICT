@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T23:48:06+09:00",
+  "fetched_at": "2026-12-06T23:49:02+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -56,11 +56,6 @@
       "currency": "KRW",
       "timestamp": "2026-12-04T19:59:59.000+09:00"
     },
-    "AAPL": {
-      "price": 344.95,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:56.000+09:00"
-    },
     "AMAT": {
       "price": 315.89,
       "currency": "USD",
@@ -70,6 +65,16 @@
       "price": 441.08,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:51.000+09:00"
+    },
+    "ASML": {
+      "price": 1306.5,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:43.000+09:00"
+    },
+    "CAT": {
+      "price": 580.49,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:22.000+09:00"
     },
     "ETHA": {
       "price": 31.5476,
@@ -96,6 +101,16 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:53.000+09:00"
     },
+    "MRK": {
+      "price": 144.56,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:03:01.000+09:00"
+    },
+    "MRNA": {
+      "price": 252.45,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:47.000+09:00"
+    },
     "MSFT": {
       "price": 446.5,
       "currency": "USD",
@@ -110,6 +125,21 @@
       "price": 133.62,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:59.000+09:00"
+    },
+    "NVO": {
+      "price": 41.2,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:53:20.000+09:00"
+    },
+    "OKLO": {
+      "price": 19.55,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:52.000+09:00"
+    },
+    "PFE": {
+      "price": 28.84,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:52:46.000+09:00"
     },
     "PLTR": {
       "price": 174.51,
@@ -161,40 +191,10 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:52.000+09:00"
     },
-    "MRNA": {
-      "price": 252.45,
+    "AAPL": {
+      "price": 344.95,
       "currency": "USD",
-      "timestamp": "2026-12-05T09:59:47.000+09:00"
-    },
-    "NVO": {
-      "price": 41.2,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:53:20.000+09:00"
-    },
-    "OKLO": {
-      "price": 19.55,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:52.000+09:00"
-    },
-    "MRK": {
-      "price": 144.56,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:03:01.000+09:00"
-    },
-    "ASML": {
-      "price": 1306.5,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:43.000+09:00"
-    },
-    "CAT": {
-      "price": 580.49,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:22.000+09:00"
-    },
-    "PFE": {
-      "price": 28.84,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:52:46.000+09:00"
+      "timestamp": "2026-12-05T09:59:56.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1323.0,
       "mid_rate": 1322.5,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-06T23:48:06+09:00"
+      "fetched_at": "2026-12-06T23:49:02+09:00"
     }
   }
 }
