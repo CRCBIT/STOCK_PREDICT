@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T07:27:02+09:00",
+  "fetched_at": "2026-12-07T07:28:02+09:00",
   "quotes": {
     "000660": {
       "price": 1268000.0,
@@ -70,16 +70,6 @@
       "price": 441.08,
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:51.000+09:00"
-    },
-    "ASML": {
-      "price": 1306.5,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:43.000+09:00"
-    },
-    "CAT": {
-      "price": 580.49,
-      "currency": "USD",
-      "timestamp": "2026-12-05T09:59:22.000+09:00"
     },
     "GOOGL": {
       "price": 281.83,
@@ -191,6 +181,16 @@
       "currency": "USD",
       "timestamp": "2026-12-05T09:59:43.000+09:00"
     },
+    "ASML": {
+      "price": 1306.5,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:43.000+09:00"
+    },
+    "CAT": {
+      "price": 580.49,
+      "currency": "USD",
+      "timestamp": "2026-12-05T09:59:22.000+09:00"
+    },
     "IBIT": {
       "price": 24.9,
       "currency": "USD",
@@ -199,10 +199,10 @@
   },
   "fx": {
     "usdkrw": {
-      "rate": 1321.3,
-      "mid_rate": 1320.8,
+      "rate": 1320.8,
+      "mid_rate": 1320.3,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-07T07:27:02+09:00"
+      "fetched_at": "2026-12-07T07:28:02+09:00"
     }
   }
 }
