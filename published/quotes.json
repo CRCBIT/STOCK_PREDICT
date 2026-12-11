@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T15:20:02+09:00",
+  "fetched_at": "2026-12-11T15:21:02+09:00",
   "quotes": {
     "000660": {
       "price": 1165000.0,
@@ -57,14 +57,19 @@
       "timestamp": "2026-12-11T15:19:58.000+09:00"
     },
     "AAPL": {
-      "price": 342.14,
+      "price": 342.12,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:19:42.000+09:00"
+      "timestamp": "2026-12-11T15:20:58.000+09:00"
+    },
+    "AMAT": {
+      "price": 293.01,
+      "currency": "USD",
+      "timestamp": "2026-12-11T15:19:21.000+09:00"
     },
     "AMD": {
-      "price": 399.26,
+      "price": 399.5,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:19:57.000+09:00"
+      "timestamp": "2026-12-11T15:20:46.000+09:00"
     },
     "ASML": {
       "price": 1235.21,
@@ -79,22 +84,12 @@
     "ETHA": {
       "price": 32.54,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:20:01.000+09:00"
+      "timestamp": "2026-12-11T15:20:09.000+09:00"
     },
     "GOOGL": {
-      "price": 268.03,
+      "price": 268.08,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:19:59.000+09:00"
-    },
-    "IBIT": {
-      "price": 26.33,
-      "currency": "USD",
-      "timestamp": "2026-12-11T15:19:33.000+09:00"
-    },
-    "KLAC": {
-      "price": 134.04,
-      "currency": "USD",
-      "timestamp": "2026-12-11T15:17:32.000+09:00"
+      "timestamp": "2026-12-11T15:21:02.000+09:00"
     },
     "LLY": {
       "price": 1375.0,
@@ -107,19 +102,19 @@
       "timestamp": "2026-12-11T15:18:15.000+09:00"
     },
     "MSFT": {
-      "price": 437.84,
+      "price": 437.94,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:20:00.000+09:00"
+      "timestamp": "2026-12-11T15:20:56.000+09:00"
     },
     "MU": {
-      "price": 702.4,
+      "price": 703.0,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:20:00.000+09:00"
+      "timestamp": "2026-12-11T15:20:59.000+09:00"
     },
     "NVDA": {
-      "price": 124.02,
+      "price": 124.06,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:20:01.000+09:00"
+      "timestamp": "2026-12-11T15:20:59.000+09:00"
     },
     "NVO": {
       "price": 40.62,
@@ -127,39 +122,39 @@
       "timestamp": "2026-12-11T15:15:18.000+09:00"
     },
     "OKLO": {
-      "price": 18.06,
+      "price": 18.05,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:19:56.000+09:00"
+      "timestamp": "2026-12-11T15:20:53.000+09:00"
     },
     "PFE": {
       "price": 28.14,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:19:42.000+09:00"
+      "timestamp": "2026-12-11T15:20:50.000+09:00"
     },
     "PLTR": {
       "price": 176.67,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:18:40.000+09:00"
+      "timestamp": "2026-12-11T15:20:24.000+09:00"
     },
     "RAM": {
       "price": 4.39,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:19:00.000+09:00"
+      "timestamp": "2026-12-11T15:21:01.000+09:00"
     },
     "SMR": {
       "price": 2.75,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:18:42.000+09:00"
+      "timestamp": "2026-12-11T15:20:34.000+09:00"
     },
     "SNDK": {
-      "price": 83.35,
+      "price": 83.43,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:20:01.000+09:00"
+      "timestamp": "2026-12-11T15:20:58.000+09:00"
     },
     "SPCX": {
-      "price": 136.43,
+      "price": 136.47,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:20:00.000+09:00"
+      "timestamp": "2026-12-11T15:20:58.000+09:00"
     },
     "STX": {
       "price": 495.2,
@@ -167,42 +162,47 @@
       "timestamp": "2026-12-11T15:17:32.000+09:00"
     },
     "TSLA": {
-      "price": 343.53,
+      "price": 343.42,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:19:56.000+09:00"
+      "timestamp": "2026-12-11T15:21:02.000+09:00"
     },
     "TSM": {
-      "price": 320.47,
+      "price": 320.41,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:20:00.000+09:00"
+      "timestamp": "2026-12-11T15:20:42.000+09:00"
     },
     "VST": {
-      "price": 130.5,
+      "price": 130.32,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:11:59.000+09:00"
-    },
-    "MRK": {
-      "price": 139.56,
-      "currency": "USD",
-      "timestamp": "2026-12-11T14:25:10.000+09:00"
+      "timestamp": "2026-12-11T15:20:59.000+09:00"
     },
     "WDC": {
       "price": 289.85,
       "currency": "USD",
       "timestamp": "2026-12-11T15:19:43.000+09:00"
     },
-    "AMAT": {
-      "price": 293.01,
+    "MRK": {
+      "price": 139.56,
       "currency": "USD",
-      "timestamp": "2026-12-11T15:19:21.000+09:00"
+      "timestamp": "2026-12-11T14:25:10.000+09:00"
+    },
+    "IBIT": {
+      "price": 26.31,
+      "currency": "USD",
+      "timestamp": "2026-12-11T15:20:59.000+09:00"
+    },
+    "KLAC": {
+      "price": 134.04,
+      "currency": "USD",
+      "timestamp": "2026-12-11T15:17:32.000+09:00"
     }
   },
   "fx": {
     "usdkrw": {
-      "rate": 1327.4,
-      "mid_rate": 1327.2,
-      "basis_point": 2.0,
-      "fetched_at": "2026-12-11T15:20:02+09:00"
+      "rate": 1327.2,
+      "mid_rate": 1327.05,
+      "basis_point": 1.0,
+      "fetched_at": "2026-12-11T15:21:02+09:00"
     }
   }
 }
