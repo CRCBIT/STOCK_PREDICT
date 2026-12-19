@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T02:47:02+09:00",
+  "fetched_at": "2026-12-20T02:48:02+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -96,15 +96,15 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:47.000+09:00"
     },
+    "MRK": {
+      "price": 136.25,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:56:26.000+09:00"
+    },
     "MRNA": {
       "price": 240.28,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:13.000+09:00"
-    },
-    "MSFT": {
-      "price": 454.43,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:57.000+09:00"
     },
     "MU": {
       "price": 804.29,
@@ -135,11 +135,6 @@
       "price": 205.0,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:54.000+09:00"
-    },
-    "RAM": {
-      "price": 5.09,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:47.000+09:00"
     },
     "SMR": {
       "price": 3.08,
@@ -186,10 +181,15 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:57:54.000+09:00"
     },
-    "MRK": {
-      "price": 136.25,
+    "MSFT": {
+      "price": 454.43,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:56:26.000+09:00"
+      "timestamp": "2026-12-19T09:59:57.000+09:00"
+    },
+    "RAM": {
+      "price": 5.09,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:47.000+09:00"
     },
     "IBIT": {
       "price": 26.15,
@@ -202,7 +202,7 @@
       "rate": 1347.9,
       "mid_rate": 1347.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-20T02:47:02+09:00"
+      "fetched_at": "2026-12-20T02:48:02+09:00"
     }
   }
 }
