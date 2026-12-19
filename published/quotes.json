@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T19:31:02+09:00",
+  "fetched_at": "2026-12-19T19:32:01+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -86,6 +86,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:41.000+09:00"
     },
+    "IBIT": {
+      "price": 26.15,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:48.000+09:00"
+    },
     "KLAC": {
       "price": 153.2,
       "currency": "USD",
@@ -95,16 +100,6 @@
       "price": 1316.89,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:47.000+09:00"
-    },
-    "MRK": {
-      "price": 136.25,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:56:26.000+09:00"
-    },
-    "MRNA": {
-      "price": 240.28,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:13.000+09:00"
     },
     "MSFT": {
       "price": 454.43,
@@ -130,11 +125,6 @@
       "price": 21.89,
       "currency": "USD",
       "timestamp": "2026-12-19T09:58:12.000+09:00"
-    },
-    "PFE": {
-      "price": 25.86,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:31.000+09:00"
     },
     "PLTR": {
       "price": 205.0,
@@ -186,15 +176,25 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:49.000+09:00"
     },
+    "MRNA": {
+      "price": 240.28,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:13.000+09:00"
+    },
     "ETHA": {
       "price": 34.88,
       "currency": "USD",
       "timestamp": "2026-12-19T09:57:54.000+09:00"
     },
-    "IBIT": {
-      "price": 26.15,
+    "MRK": {
+      "price": 136.25,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:48.000+09:00"
+      "timestamp": "2026-12-19T09:56:26.000+09:00"
+    },
+    "PFE": {
+      "price": 25.86,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:31.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1347.9,
       "mid_rate": 1347.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-19T19:31:02+09:00"
+      "fetched_at": "2026-12-19T19:32:01+09:00"
     }
   }
 }
