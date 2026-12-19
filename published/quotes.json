@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T15:26:02+09:00",
+  "fetched_at": "2026-12-19T15:27:02+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -61,6 +61,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:50.000+09:00"
     },
+    "AMAT": {
+      "price": 327.65,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:29.000+09:00"
+    },
     "AMD": {
       "price": 514.3,
       "currency": "USD",
@@ -101,11 +106,6 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:47.000+09:00"
     },
-    "MRK": {
-      "price": 136.25,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:56:26.000+09:00"
-    },
     "MRNA": {
       "price": 240.28,
       "currency": "USD",
@@ -116,15 +116,20 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:57.000+09:00"
     },
+    "MU": {
+      "price": 804.29,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:59.000+09:00"
+    },
     "NVDA": {
       "price": 141.78,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:59.000+09:00"
     },
-    "OKLO": {
-      "price": 21.89,
+    "NVO": {
+      "price": 38.62,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:58:12.000+09:00"
+      "timestamp": "2026-12-19T09:59:55.000+09:00"
     },
     "PFE": {
       "price": 25.86,
@@ -135,11 +140,6 @@
       "price": 205.0,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:54.000+09:00"
-    },
-    "RAM": {
-      "price": 5.09,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:47.000+09:00"
     },
     "SMR": {
       "price": 3.08,
@@ -181,20 +181,20 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:49.000+09:00"
     },
-    "NVO": {
-      "price": 38.62,
+    "OKLO": {
+      "price": 21.89,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:55.000+09:00"
+      "timestamp": "2026-12-19T09:58:12.000+09:00"
     },
-    "AMAT": {
-      "price": 327.65,
+    "MRK": {
+      "price": 136.25,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:29.000+09:00"
+      "timestamp": "2026-12-19T09:56:26.000+09:00"
     },
-    "MU": {
-      "price": 804.29,
+    "RAM": {
+      "price": 5.09,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:59.000+09:00"
+      "timestamp": "2026-12-19T09:59:47.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1346.9,
       "mid_rate": 1346.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-19T15:26:02+09:00"
+      "fetched_at": "2026-12-19T15:27:02+09:00"
     }
   }
 }
