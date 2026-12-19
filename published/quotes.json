@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T18:28:02+09:00",
+  "fetched_at": "2026-12-19T18:29:02+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -56,11 +56,6 @@
       "currency": "KRW",
       "timestamp": "2026-12-18T19:59:58.000+09:00"
     },
-    "AAPL": {
-      "price": 338.6,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:50.000+09:00"
-    },
     "AMAT": {
       "price": 327.65,
       "currency": "USD",
@@ -91,11 +86,6 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:41.000+09:00"
     },
-    "IBIT": {
-      "price": 26.15,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:48.000+09:00"
-    },
     "KLAC": {
       "price": 153.2,
       "currency": "USD",
@@ -123,6 +113,11 @@
     },
     "MU": {
       "price": 804.29,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:59.000+09:00"
+    },
+    "NVDA": {
+      "price": 141.78,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:59.000+09:00"
     },
@@ -181,20 +176,25 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:26.000+09:00"
     },
+    "VST": {
+      "price": 141.0,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:33.000+09:00"
+    },
     "WDC": {
       "price": 366.51,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:49.000+09:00"
     },
-    "NVDA": {
-      "price": 141.78,
+    "AAPL": {
+      "price": 338.6,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:59.000+09:00"
+      "timestamp": "2026-12-19T09:59:50.000+09:00"
     },
-    "VST": {
-      "price": 141.0,
+    "IBIT": {
+      "price": 26.15,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:33.000+09:00"
+      "timestamp": "2026-12-19T09:59:48.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1347.9,
       "mid_rate": 1347.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-19T18:28:02+09:00"
+      "fetched_at": "2026-12-19T18:29:02+09:00"
     }
   }
 }
