@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T07:32:02+09:00",
+  "fetched_at": "2026-12-20T07:33:01+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -60,11 +60,6 @@
       "price": 338.6,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:50.000+09:00"
-    },
-    "AMAT": {
-      "price": 327.65,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:29.000+09:00"
     },
     "AMD": {
       "price": 514.3,
@@ -146,15 +141,15 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:54.000+09:00"
     },
+    "SNDK": {
+      "price": 92.07,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:58.000+09:00"
+    },
     "SPCX": {
       "price": 154.6,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:56.000+09:00"
-    },
-    "STX": {
-      "price": 615.0,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:57:41.000+09:00"
     },
     "TSLA": {
       "price": 393.5,
@@ -181,15 +176,20 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:57:54.000+09:00"
     },
+    "STX": {
+      "price": 615.0,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:57:41.000+09:00"
+    },
     "LLY": {
       "price": 1316.89,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:47.000+09:00"
     },
-    "SNDK": {
-      "price": 92.07,
+    "AMAT": {
+      "price": 327.65,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:58.000+09:00"
+      "timestamp": "2026-12-19T09:59:29.000+09:00"
     },
     "IBIT": {
       "price": 26.15,
@@ -202,7 +202,7 @@
       "rate": 1347.9,
       "mid_rate": 1347.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-20T07:32:02+09:00"
+      "fetched_at": "2026-12-20T07:33:01+09:00"
     }
   }
 }
