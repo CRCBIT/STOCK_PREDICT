@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T13:13:02+09:00",
+  "fetched_at": "2026-12-19T13:14:02+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -96,6 +96,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:48.000+09:00"
     },
+    "KLAC": {
+      "price": 153.2,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:26.000+09:00"
+    },
     "LLY": {
       "price": 1316.89,
       "currency": "USD",
@@ -151,6 +156,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:47.000+09:00"
     },
+    "SMR": {
+      "price": 3.08,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:54.000+09:00"
+    },
     "SNDK": {
       "price": 92.07,
       "currency": "USD",
@@ -171,11 +181,6 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:57.000+09:00"
     },
-    "TSM": {
-      "price": 357.01,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:26.000+09:00"
-    },
     "VST": {
       "price": 141.0,
       "currency": "USD",
@@ -186,13 +191,8 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:49.000+09:00"
     },
-    "SMR": {
-      "price": 3.08,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:54.000+09:00"
-    },
-    "KLAC": {
-      "price": 153.2,
+    "TSM": {
+      "price": 357.01,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:26.000+09:00"
     }
@@ -202,7 +202,7 @@
       "rate": 1346.9,
       "mid_rate": 1346.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-19T13:13:02+09:00"
+      "fetched_at": "2026-12-19T13:14:02+09:00"
     }
   }
 }
