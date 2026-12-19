@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T16:02:01+09:00",
+  "fetched_at": "2026-12-19T16:03:02+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -61,11 +61,6 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:50.000+09:00"
     },
-    "AMAT": {
-      "price": 327.65,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:29.000+09:00"
-    },
     "AMD": {
       "price": 514.3,
       "currency": "USD",
@@ -95,6 +90,11 @@
       "price": 1316.89,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:47.000+09:00"
+    },
+    "MRK": {
+      "price": 136.25,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:56:26.000+09:00"
     },
     "MRNA": {
       "price": 240.28,
@@ -171,11 +171,6 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:26.000+09:00"
     },
-    "VST": {
-      "price": 141.0,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:33.000+09:00"
-    },
     "WDC": {
       "price": 366.51,
       "currency": "USD",
@@ -186,10 +181,15 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:57:54.000+09:00"
     },
-    "MRK": {
-      "price": 136.25,
+    "VST": {
+      "price": 141.0,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:56:26.000+09:00"
+      "timestamp": "2026-12-19T09:59:33.000+09:00"
+    },
+    "AMAT": {
+      "price": 327.65,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:29.000+09:00"
     },
     "IBIT": {
       "price": 26.15,
@@ -202,7 +202,7 @@
       "rate": 1347.9,
       "mid_rate": 1347.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-19T16:02:01+09:00"
+      "fetched_at": "2026-12-19T16:03:02+09:00"
     }
   }
 }
