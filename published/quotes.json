@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T21:58:01+09:00",
+  "fetched_at": "2026-12-19T21:59:02+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -141,20 +141,25 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:54.000+09:00"
     },
+    "RAM": {
+      "price": 5.09,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:47.000+09:00"
+    },
     "SMR": {
       "price": 3.08,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:54.000+09:00"
     },
-    "SNDK": {
-      "price": 92.07,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:58.000+09:00"
-    },
     "SPCX": {
       "price": 154.6,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:56.000+09:00"
+    },
+    "STX": {
+      "price": 615.0,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:57:41.000+09:00"
     },
     "TSLA": {
       "price": 393.5,
@@ -171,25 +176,20 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:33.000+09:00"
     },
-    "ETHA": {
-      "price": 34.88,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:57:54.000+09:00"
-    },
-    "STX": {
-      "price": 615.0,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:57:41.000+09:00"
-    },
     "WDC": {
       "price": 366.51,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:49.000+09:00"
     },
-    "RAM": {
-      "price": 5.09,
+    "ETHA": {
+      "price": 34.88,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:47.000+09:00"
+      "timestamp": "2026-12-19T09:57:54.000+09:00"
+    },
+    "SNDK": {
+      "price": 92.07,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:58.000+09:00"
     },
     "IBIT": {
       "price": 26.15,
@@ -202,7 +202,7 @@
       "rate": 1347.9,
       "mid_rate": 1347.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-19T21:58:01+09:00"
+      "fetched_at": "2026-12-19T21:59:02+09:00"
     }
   }
 }
