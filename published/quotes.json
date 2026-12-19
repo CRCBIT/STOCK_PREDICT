@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T17:43:02+09:00",
+  "fetched_at": "2026-12-19T17:44:01+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -121,15 +121,15 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:59.000+09:00"
     },
+    "NVO": {
+      "price": 38.62,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:55.000+09:00"
+    },
     "OKLO": {
       "price": 21.89,
       "currency": "USD",
       "timestamp": "2026-12-19T09:58:12.000+09:00"
-    },
-    "PFE": {
-      "price": 25.86,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:31.000+09:00"
     },
     "PLTR": {
       "price": 205.0,
@@ -171,25 +171,25 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:26.000+09:00"
     },
+    "VST": {
+      "price": 141.0,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:33.000+09:00"
+    },
     "WDC": {
       "price": 366.51,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:49.000+09:00"
-    },
-    "NVO": {
-      "price": 38.62,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:55.000+09:00"
     },
     "ETHA": {
       "price": 34.88,
       "currency": "USD",
       "timestamp": "2026-12-19T09:57:54.000+09:00"
     },
-    "VST": {
-      "price": 141.0,
+    "PFE": {
+      "price": 25.86,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:33.000+09:00"
+      "timestamp": "2026-12-19T09:59:31.000+09:00"
     },
     "IBIT": {
       "price": 26.15,
@@ -202,7 +202,7 @@
       "rate": 1347.9,
       "mid_rate": 1347.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-19T17:43:02+09:00"
+      "fetched_at": "2026-12-19T17:44:01+09:00"
     }
   }
 }
