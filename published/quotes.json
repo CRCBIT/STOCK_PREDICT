@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T08:54:02+09:00",
+  "fetched_at": "2026-12-21T08:55:02+09:00",
   "quotes": {
     "000660": {
       "price": 1247000.0,
@@ -81,6 +81,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:05.000+09:00"
     },
+    "ETHA": {
+      "price": 34.88,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:57:54.000+09:00"
+    },
     "GOOGL": {
       "price": 284.36,
       "currency": "USD",
@@ -156,6 +161,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:54.000+09:00"
     },
+    "SNDK": {
+      "price": 92.07,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:58.000+09:00"
+    },
     "SPCX": {
       "price": 154.6,
       "currency": "USD",
@@ -185,24 +195,14 @@
       "price": 366.51,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:49.000+09:00"
-    },
-    "ETHA": {
-      "price": 34.88,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:57:54.000+09:00"
-    },
-    "SNDK": {
-      "price": 92.07,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:58.000+09:00"
     }
   },
   "fx": {
     "usdkrw": {
-      "rate": 1341.5,
-      "mid_rate": 1341.05,
+      "rate": 1341.3,
+      "mid_rate": 1340.95,
       "basis_point": 3.0,
-      "fetched_at": "2026-12-21T08:54:02+09:00"
+      "fetched_at": "2026-12-21T08:55:02+09:00"
     }
   }
 }
