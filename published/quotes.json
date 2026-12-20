@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T07:17:02+09:00",
+  "fetched_at": "2026-12-21T07:18:01+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -66,16 +66,6 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:29.000+09:00"
     },
-    "AMD": {
-      "price": 514.3,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:59.000+09:00"
-    },
-    "ASML": {
-      "price": 1436.0,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:57:40.000+09:00"
-    },
     "CAT": {
       "price": 573.99,
       "currency": "USD",
@@ -85,6 +75,11 @@
       "price": 284.36,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:41.000+09:00"
+    },
+    "IBIT": {
+      "price": 26.15,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:48.000+09:00"
     },
     "KLAC": {
       "price": 153.2,
@@ -191,18 +186,23 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:57:54.000+09:00"
     },
-    "IBIT": {
-      "price": 26.15,
+    "ASML": {
+      "price": 1436.0,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:48.000+09:00"
+      "timestamp": "2026-12-19T09:57:40.000+09:00"
+    },
+    "AMD": {
+      "price": 514.3,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:59.000+09:00"
     }
   },
   "fx": {
     "usdkrw": {
-      "rate": 1346.9,
-      "mid_rate": 1346.4,
+      "rate": 1347.3,
+      "mid_rate": 1346.8,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-21T07:17:02+09:00"
+      "fetched_at": "2026-12-21T07:18:01+09:00"
     }
   }
 }
