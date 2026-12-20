@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T04:13:01+09:00",
+  "fetched_at": "2026-12-21T04:14:02+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -66,6 +66,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:29.000+09:00"
     },
+    "AMD": {
+      "price": 514.3,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:59.000+09:00"
+    },
     "ASML": {
       "price": 1436.0,
       "currency": "USD",
@@ -90,6 +95,11 @@
       "price": 153.2,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:26.000+09:00"
+    },
+    "LLY": {
+      "price": 1316.89,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:47.000+09:00"
     },
     "MRK": {
       "price": 136.25,
@@ -116,6 +126,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:59.000+09:00"
     },
+    "NVO": {
+      "price": 38.62,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:55.000+09:00"
+    },
     "OKLO": {
       "price": 21.89,
       "currency": "USD",
@@ -136,11 +151,6 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:47.000+09:00"
     },
-    "SMR": {
-      "price": 3.08,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:54.000+09:00"
-    },
     "SNDK": {
       "price": 92.07,
       "currency": "USD",
@@ -150,11 +160,6 @@
       "price": 154.6,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:56.000+09:00"
-    },
-    "STX": {
-      "price": 615.0,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:57:41.000+09:00"
     },
     "TSLA": {
       "price": 393.5,
@@ -176,25 +181,20 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:49.000+09:00"
     },
-    "NVO": {
-      "price": 38.62,
+    "SMR": {
+      "price": 3.08,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:55.000+09:00"
+      "timestamp": "2026-12-19T09:59:54.000+09:00"
     },
     "ETHA": {
       "price": 34.88,
       "currency": "USD",
       "timestamp": "2026-12-19T09:57:54.000+09:00"
     },
-    "LLY": {
-      "price": 1316.89,
+    "STX": {
+      "price": 615.0,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:47.000+09:00"
-    },
-    "AMD": {
-      "price": 514.3,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:59.000+09:00"
+      "timestamp": "2026-12-19T09:57:41.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1347.9,
       "mid_rate": 1347.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-21T04:13:01+09:00"
+      "fetched_at": "2026-12-21T04:14:02+09:00"
     }
   }
 }
