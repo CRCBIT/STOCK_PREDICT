@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T06:38:02+09:00",
+  "fetched_at": "2026-12-21T06:39:01+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -86,10 +86,10 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:41.000+09:00"
     },
-    "IBIT": {
-      "price": 26.15,
+    "KLAC": {
+      "price": 153.2,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:48.000+09:00"
+      "timestamp": "2026-12-19T09:59:26.000+09:00"
     },
     "LLY": {
       "price": 1316.89,
@@ -141,11 +141,6 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:47.000+09:00"
     },
-    "SMR": {
-      "price": 3.08,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:54.000+09:00"
-    },
     "SNDK": {
       "price": 92.07,
       "currency": "USD",
@@ -166,6 +161,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:57.000+09:00"
     },
+    "TSM": {
+      "price": 357.01,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:26.000+09:00"
+    },
     "VST": {
       "price": 141.0,
       "currency": "USD",
@@ -175,6 +175,11 @@
       "price": 366.51,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:49.000+09:00"
+    },
+    "SMR": {
+      "price": 3.08,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:54.000+09:00"
     },
     "NVO": {
       "price": 38.62,
@@ -186,15 +191,10 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:57:54.000+09:00"
     },
-    "TSM": {
-      "price": 357.01,
+    "IBIT": {
+      "price": 26.15,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:59:26.000+09:00"
-    },
-    "KLAC": {
-      "price": 153.2,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:26.000+09:00"
+      "timestamp": "2026-12-19T09:59:48.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1347.9,
       "mid_rate": 1347.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-21T06:38:02+09:00"
+      "fetched_at": "2026-12-21T06:39:01+09:00"
     }
   }
 }
