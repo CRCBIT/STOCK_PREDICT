@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T10:14:02+09:00",
+  "fetched_at": "2026-12-20T10:15:02+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -61,11 +61,6 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:50.000+09:00"
     },
-    "AMAT": {
-      "price": 327.65,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:29.000+09:00"
-    },
     "AMD": {
       "price": 514.3,
       "currency": "USD",
@@ -90,11 +85,6 @@
       "price": 26.15,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:48.000+09:00"
-    },
-    "KLAC": {
-      "price": 153.2,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:26.000+09:00"
     },
     "LLY": {
       "price": 1316.89,
@@ -195,6 +185,16 @@
       "price": 34.88,
       "currency": "USD",
       "timestamp": "2026-12-19T09:57:54.000+09:00"
+    },
+    "AMAT": {
+      "price": 327.65,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:29.000+09:00"
+    },
+    "KLAC": {
+      "price": 153.2,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:26.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1347.9,
       "mid_rate": 1347.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-20T10:14:02+09:00"
+      "fetched_at": "2026-12-20T10:15:02+09:00"
     }
   }
 }
