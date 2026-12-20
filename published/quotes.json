@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T23:08:02+09:00",
+  "fetched_at": "2026-12-20T23:09:02+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -101,11 +101,6 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:56:26.000+09:00"
     },
-    "MRNA": {
-      "price": 240.28,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:13.000+09:00"
-    },
     "MSFT": {
       "price": 454.43,
       "currency": "USD",
@@ -186,6 +181,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:49.000+09:00"
     },
+    "MRNA": {
+      "price": 240.28,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:13.000+09:00"
+    },
     "ETHA": {
       "price": 34.88,
       "currency": "USD",
@@ -202,7 +202,7 @@
       "rate": 1347.9,
       "mid_rate": 1347.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-20T23:08:02+09:00"
+      "fetched_at": "2026-12-20T23:09:02+09:00"
     }
   }
 }
