@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T08:56:02+09:00",
+  "fetched_at": "2026-12-21T08:57:02+09:00",
   "quotes": {
     "000660": {
       "price": 1247000.0,
@@ -71,20 +71,25 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:59.000+09:00"
     },
-    "ASML": {
-      "price": 1436.0,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:57:40.000+09:00"
-    },
     "CAT": {
       "price": 573.99,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:05.000+09:00"
     },
+    "ETHA": {
+      "price": 34.88,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:57:54.000+09:00"
+    },
     "GOOGL": {
       "price": 284.36,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:41.000+09:00"
+    },
+    "IBIT": {
+      "price": 26.15,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:48.000+09:00"
     },
     "KLAC": {
       "price": 153.2,
@@ -110,6 +115,11 @@
       "price": 454.43,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:57.000+09:00"
+    },
+    "MU": {
+      "price": 804.29,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:59.000+09:00"
     },
     "NVDA": {
       "price": 141.78,
@@ -181,28 +191,18 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:49.000+09:00"
     },
-    "ETHA": {
-      "price": 34.88,
+    "ASML": {
+      "price": 1436.0,
       "currency": "USD",
-      "timestamp": "2026-12-19T09:57:54.000+09:00"
-    },
-    "MU": {
-      "price": 804.29,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:59.000+09:00"
-    },
-    "IBIT": {
-      "price": 26.15,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:48.000+09:00"
+      "timestamp": "2026-12-19T09:57:40.000+09:00"
     }
   },
   "fx": {
     "usdkrw": {
-      "rate": 1341.4,
-      "mid_rate": 1341.0,
+      "rate": 1341.8,
+      "mid_rate": 1341.4,
       "basis_point": 3.0,
-      "fetched_at": "2026-12-21T08:56:02+09:00"
+      "fetched_at": "2026-12-21T08:57:02+09:00"
     }
   }
 }
