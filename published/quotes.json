@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T07:12:02+09:00",
+  "fetched_at": "2026-12-21T07:13:02+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -56,6 +56,16 @@
       "currency": "KRW",
       "timestamp": "2026-12-18T19:59:58.000+09:00"
     },
+    "AAPL": {
+      "price": 338.6,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:50.000+09:00"
+    },
+    "AMAT": {
+      "price": 327.65,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:29.000+09:00"
+    },
     "AMD": {
       "price": 514.3,
       "currency": "USD",
@@ -70,6 +80,11 @@
       "price": 573.99,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:05.000+09:00"
+    },
+    "ETHA": {
+      "price": 34.88,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:57:54.000+09:00"
     },
     "GOOGL": {
       "price": 284.36,
@@ -110,6 +125,11 @@
       "price": 141.78,
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:59.000+09:00"
+    },
+    "NVO": {
+      "price": 38.62,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:59:55.000+09:00"
     },
     "OKLO": {
       "price": 21.89,
@@ -171,26 +191,6 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:49.000+09:00"
     },
-    "NVO": {
-      "price": 38.62,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:55.000+09:00"
-    },
-    "ETHA": {
-      "price": 34.88,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:57:54.000+09:00"
-    },
-    "AAPL": {
-      "price": 338.6,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:50.000+09:00"
-    },
-    "AMAT": {
-      "price": 327.65,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:59:29.000+09:00"
-    },
     "KLAC": {
       "price": 153.2,
       "currency": "USD",
@@ -202,7 +202,7 @@
       "rate": 1346.9,
       "mid_rate": 1346.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-21T07:12:02+09:00"
+      "fetched_at": "2026-12-21T07:13:02+09:00"
     }
   }
 }
