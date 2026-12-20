@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T12:12:02+09:00",
+  "fetched_at": "2026-12-20T12:13:02+09:00",
   "quotes": {
     "000660": {
       "price": 1224000.0,
@@ -81,6 +81,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:05.000+09:00"
     },
+    "ETHA": {
+      "price": 34.88,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:57:54.000+09:00"
+    },
     "GOOGL": {
       "price": 284.36,
       "currency": "USD",
@@ -131,6 +136,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:55.000+09:00"
     },
+    "OKLO": {
+      "price": 21.89,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:58:12.000+09:00"
+    },
     "PFE": {
       "price": 25.86,
       "currency": "USD",
@@ -161,6 +171,11 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:56.000+09:00"
     },
+    "STX": {
+      "price": 615.0,
+      "currency": "USD",
+      "timestamp": "2026-12-19T09:57:41.000+09:00"
+    },
     "TSLA": {
       "price": 393.5,
       "currency": "USD",
@@ -176,21 +191,6 @@
       "currency": "USD",
       "timestamp": "2026-12-19T09:59:33.000+09:00"
     },
-    "ETHA": {
-      "price": 34.88,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:57:54.000+09:00"
-    },
-    "OKLO": {
-      "price": 21.89,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:58:12.000+09:00"
-    },
-    "STX": {
-      "price": 615.0,
-      "currency": "USD",
-      "timestamp": "2026-12-19T09:57:41.000+09:00"
-    },
     "WDC": {
       "price": 366.51,
       "currency": "USD",
@@ -202,7 +202,7 @@
       "rate": 1347.9,
       "mid_rate": 1347.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-20T12:12:02+09:00"
+      "fetched_at": "2026-12-20T12:13:02+09:00"
     }
   }
 }
