@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T22:09:02+09:00",
+  "fetched_at": "2026-12-22T22:10:02+09:00",
   "quotes": {
     "000660": {
       "price": 1170000.0,
@@ -57,29 +57,29 @@
       "timestamp": "2026-12-22T19:59:57.000+09:00"
     },
     "AAPL": {
-      "price": 344.1,
+      "price": 344.06,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:59.000+09:00"
+      "timestamp": "2026-12-22T22:09:58.000+09:00"
     },
     "AMAT": {
-      "price": 296.95,
+      "price": 297.0,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:53.000+09:00"
+      "timestamp": "2026-12-22T22:09:36.000+09:00"
     },
     "AMD": {
-      "price": 475.0,
+      "price": 474.68,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:56.000+09:00"
+      "timestamp": "2026-12-22T22:09:37.000+09:00"
     },
     "ASML": {
-      "price": 1338.62,
+      "price": 1338.0,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:55.000+09:00"
+      "timestamp": "2026-12-22T22:09:17.000+09:00"
     },
     "CAT": {
-      "price": 561.3,
+      "price": 561.66,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:45.000+09:00"
+      "timestamp": "2026-12-22T22:09:53.000+09:00"
     },
     "ETHA": {
       "price": 33.09,
@@ -87,49 +87,54 @@
       "timestamp": "2026-12-22T22:08:55.000+09:00"
     },
     "GOOGL": {
-      "price": 286.96,
+      "price": 287.11,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:59.000+09:00"
+      "timestamp": "2026-12-22T22:09:59.000+09:00"
+    },
+    "IBIT": {
+      "price": 25.56,
+      "currency": "USD",
+      "timestamp": "2026-12-22T22:09:25.000+09:00"
     },
     "KLAC": {
-      "price": 137.62,
+      "price": 137.23,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:57.000+09:00"
+      "timestamp": "2026-12-22T22:09:48.000+09:00"
     },
     "LLY": {
-      "price": 1335.17,
+      "price": 1334.5,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:46.000+09:00"
+      "timestamp": "2026-12-22T22:09:38.000+09:00"
     },
     "MRK": {
-      "price": 138.09,
+      "price": 138.0,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:06:31.000+09:00"
+      "timestamp": "2026-12-22T22:09:43.000+09:00"
     },
     "MRNA": {
-      "price": 246.76,
+      "price": 246.61,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:58.000+09:00"
+      "timestamp": "2026-12-22T22:09:32.000+09:00"
     },
     "MSFT": {
-      "price": 459.58,
+      "price": 459.75,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:48.000+09:00"
+      "timestamp": "2026-12-22T22:09:57.000+09:00"
     },
     "MU": {
-      "price": 759.21,
+      "price": 758.29,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:09:01.000+09:00"
+      "timestamp": "2026-12-22T22:10:00.000+09:00"
     },
     "NVDA": {
-      "price": 133.85,
+      "price": 133.89,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:09:02.000+09:00"
+      "timestamp": "2026-12-22T22:09:59.000+09:00"
     },
     "NVO": {
-      "price": 38.57,
+      "price": 38.55,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:49.000+09:00"
+      "timestamp": "2026-12-22T22:09:45.000+09:00"
     },
     "OKLO": {
       "price": 20.92,
@@ -137,72 +142,67 @@
       "timestamp": "2026-12-22T22:07:48.000+09:00"
     },
     "PFE": {
-      "price": 26.39,
+      "price": 26.4,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:41.000+09:00"
+      "timestamp": "2026-12-22T22:09:47.000+09:00"
     },
     "PLTR": {
-      "price": 201.03,
+      "price": 201.22,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:09:00.000+09:00"
+      "timestamp": "2026-12-22T22:09:42.000+09:00"
     },
     "RAM": {
       "price": 4.49,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:24.000+09:00"
+      "timestamp": "2026-12-22T22:09:41.000+09:00"
     },
     "SMR": {
-      "price": 2.86,
+      "price": 2.865,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:54.000+09:00"
+      "timestamp": "2026-12-22T22:09:23.000+09:00"
     },
     "SNDK": {
-      "price": 85.93,
+      "price": 85.83,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:09:00.000+09:00"
-    },
-    "STX": {
-      "price": 576.88,
-      "currency": "USD",
-      "timestamp": "2026-12-22T22:08:58.000+09:00"
-    },
-    "TSLA": {
-      "price": 387.31,
-      "currency": "USD",
-      "timestamp": "2026-12-22T22:08:57.000+09:00"
-    },
-    "TSM": {
-      "price": 340.82,
-      "currency": "USD",
-      "timestamp": "2026-12-22T22:09:02.000+09:00"
-    },
-    "VST": {
-      "price": 145.0,
-      "currency": "USD",
-      "timestamp": "2026-12-22T22:08:57.000+09:00"
-    },
-    "WDC": {
-      "price": 344.98,
-      "currency": "USD",
-      "timestamp": "2026-12-22T22:09:02.000+09:00"
+      "timestamp": "2026-12-22T22:10:00.000+09:00"
     },
     "SPCX": {
-      "price": 150.76,
+      "price": 150.4557,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:57.000+09:00"
+      "timestamp": "2026-12-22T22:10:00.000+09:00"
     },
-    "IBIT": {
-      "price": 25.55,
+    "STX": {
+      "price": 576.2225,
       "currency": "USD",
-      "timestamp": "2026-12-22T22:08:55.000+09:00"
+      "timestamp": "2026-12-22T22:09:51.000+09:00"
+    },
+    "TSLA": {
+      "price": 387.01,
+      "currency": "USD",
+      "timestamp": "2026-12-22T22:09:59.000+09:00"
+    },
+    "TSM": {
+      "price": 340.78,
+      "currency": "USD",
+      "timestamp": "2026-12-22T22:10:00.000+09:00"
+    },
+    "VST": {
+      "price": 145.01,
+      "currency": "USD",
+      "timestamp": "2026-12-22T22:09:57.000+09:00"
+    },
+    "WDC": {
+      "price": 344.77,
+      "currency": "USD",
+      "timestamp": "2026-12-22T22:09:51.000+09:00"
     }
   },
   "fx": {
     "usdkrw": {
-      "rate": 1342.74,
-      "mid_rate": 1342.24,
+      "rate": 1342.65,
+      "mid_rate": 1342.15,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-22T22:09:02+09:00"
+      "fetched_at": "2026-12-22T22:10:02+09:00"
     }
   }
 }
