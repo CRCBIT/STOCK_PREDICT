@@ -1,60 +1,60 @@
 {
-  "fetched_at": "2026-12-24T09:53:01+09:00",
+  "fetched_at": "2026-12-24T09:54:02+09:00",
   "quotes": {
     "000660": {
-      "price": 1179000.0,
+      "price": 1178000.0,
       "currency": "KRW",
-      "timestamp": "2026-12-24T09:53:01.000+09:00"
+      "timestamp": "2026-12-24T09:54:02.000+09:00"
     },
     "005380": {
-      "price": 327000.0,
+      "price": 327500.0,
       "currency": "KRW",
-      "timestamp": "2026-12-24T09:53:01.000+09:00"
+      "timestamp": "2026-12-24T09:54:02.000+09:00"
     },
     "005930": {
-      "price": 182000.0,
+      "price": 181950.0,
       "currency": "KRW",
-      "timestamp": "2026-12-24T09:53:01.000+09:00"
+      "timestamp": "2026-12-24T09:54:02.000+09:00"
     },
     "006400": {
       "price": 429500.0,
       "currency": "KRW",
-      "timestamp": "2026-12-24T09:53:01.000+09:00"
+      "timestamp": "2026-12-24T09:54:02.000+09:00"
     },
     "034020": {
-      "price": 55000.0,
+      "price": 54900.0,
       "currency": "KRW",
-      "timestamp": "2026-12-24T09:53:01.000+09:00"
+      "timestamp": "2026-12-24T09:54:01.000+09:00"
     },
     "042700": {
-      "price": 167100.0,
+      "price": 166700.0,
       "currency": "KRW",
-      "timestamp": "2026-12-24T09:53:01.000+09:00"
+      "timestamp": "2026-12-24T09:54:02.000+09:00"
     },
     "096770": {
       "price": 93100.0,
       "currency": "KRW",
-      "timestamp": "2026-12-24T09:53:01.000+09:00"
+      "timestamp": "2026-12-24T09:54:02.000+09:00"
     },
     "247540": {
-      "price": 96400.0,
+      "price": 96300.0,
       "currency": "KRW",
-      "timestamp": "2026-12-24T09:53:00.000+09:00"
+      "timestamp": "2026-12-24T09:54:02.000+09:00"
     },
     "373220": {
       "price": 343000.0,
       "currency": "KRW",
-      "timestamp": "2026-12-24T09:53:00.000+09:00"
+      "timestamp": "2026-12-24T09:54:02.000+09:00"
     },
     "353200": {
-      "price": 79500.0,
+      "price": 79400.0,
       "currency": "KRW",
-      "timestamp": "2026-12-24T09:52:57.000+09:00"
+      "timestamp": "2026-12-24T09:53:59.000+09:00"
     },
     "403870": {
-      "price": 42150.0,
+      "price": 42050.0,
       "currency": "KRW",
-      "timestamp": "2026-12-24T09:53:01.000+09:00"
+      "timestamp": "2026-12-24T09:54:02.000+09:00"
     },
     "AAPL": {
       "price": 342.43,
@@ -81,18 +81,28 @@
       "currency": "USD",
       "timestamp": null
     },
+    "ETHA": {
+      "price": 34.41,
+      "currency": "USD",
+      "timestamp": null
+    },
     "GOOGL": {
       "price": 289.42,
       "currency": "USD",
       "timestamp": null
     },
-    "LLY": {
-      "price": 1329.23,
+    "IBIT": {
+      "price": 26.67,
       "currency": "USD",
       "timestamp": null
     },
-    "MRK": {
-      "price": 137.88,
+    "KLAC": {
+      "price": 140.57,
+      "currency": "USD",
+      "timestamp": null
+    },
+    "LLY": {
+      "price": 1329.23,
       "currency": "USD",
       "timestamp": null
     },
@@ -181,28 +191,18 @@
       "currency": "USD",
       "timestamp": null
     },
-    "ETHA": {
-      "price": 34.41,
-      "currency": "USD",
-      "timestamp": null
-    },
-    "IBIT": {
-      "price": 26.67,
-      "currency": "USD",
-      "timestamp": null
-    },
-    "KLAC": {
-      "price": 140.57,
+    "MRK": {
+      "price": 137.88,
       "currency": "USD",
       "timestamp": null
     }
   },
   "fx": {
     "usdkrw": {
-      "rate": 1337.0,
-      "mid_rate": 1336.85,
+      "rate": 1337.1,
+      "mid_rate": 1336.9,
       "basis_point": 1.0,
-      "fetched_at": "2026-12-24T09:53:01+09:00"
+      "fetched_at": "2026-12-24T09:54:02+09:00"
     }
   }
 }
