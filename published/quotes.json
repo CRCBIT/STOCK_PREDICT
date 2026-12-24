@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T07:07:02+09:00",
+  "fetched_at": "2026-12-25T07:08:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -81,20 +81,15 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
-    "ETHA": {
-      "price": 34.94,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
-    },
     "GOOGL": {
       "price": 291.73,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:38.000+09:00"
     },
-    "IBIT": {
-      "price": 27.5,
+    "KLAC": {
+      "price": 138.79,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
     "LLY": {
       "price": 1349.55,
@@ -105,11 +100,6 @@
       "price": 139.49,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:05.000+09:00"
-    },
-    "MRNA": {
-      "price": 248.85,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:01.000+09:00"
     },
     "MSFT": {
       "price": 465.23,
@@ -146,10 +136,10 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:56.000+09:00"
     },
-    "RAM": {
-      "price": 4.63,
+    "SMR": {
+      "price": 2.99,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:58:25.000+09:00"
+      "timestamp": "2026-12-25T06:59:51.000+09:00"
     },
     "SNDK": {
       "price": 87.3,
@@ -160,6 +150,11 @@
       "price": 154.97,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:56.000+09:00"
+    },
+    "STX": {
+      "price": 600.0,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:48.000+09:00"
     },
     "TSLA": {
       "price": 392.15,
@@ -181,20 +176,25 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
-    "SMR": {
-      "price": 2.99,
+    "MRNA": {
+      "price": 248.85,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:51.000+09:00"
+      "timestamp": "2026-12-25T06:59:01.000+09:00"
     },
-    "STX": {
-      "price": 600.0,
+    "ETHA": {
+      "price": 34.94,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:48.000+09:00"
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
-    "KLAC": {
-      "price": 138.79,
+    "RAM": {
+      "price": 4.63,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
+      "timestamp": "2026-12-25T06:58:25.000+09:00"
+    },
+    "IBIT": {
+      "price": 27.5,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1334.4,
       "mid_rate": 1333.9,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T07:07:02+09:00"
+      "fetched_at": "2026-12-25T07:08:02+09:00"
     }
   }
 }
