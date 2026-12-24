@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T08:14:02+09:00",
+  "fetched_at": "2026-12-25T08:15:01+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -81,11 +81,6 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
-    "ETHA": {
-      "price": 34.94,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
-    },
     "GOOGL": {
       "price": 291.73,
       "currency": "USD",
@@ -105,11 +100,6 @@
       "price": 139.49,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:05.000+09:00"
-    },
-    "MRNA": {
-      "price": 248.85,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:01.000+09:00"
     },
     "MSFT": {
       "price": 465.23,
@@ -191,6 +181,16 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
+    "MRNA": {
+      "price": 248.85,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:01.000+09:00"
+    },
+    "ETHA": {
+      "price": 34.94,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
+    },
     "IBIT": {
       "price": 27.5,
       "currency": "USD",
@@ -202,7 +202,7 @@
       "rate": 1330.4,
       "mid_rate": 1329.9,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T08:14:02+09:00"
+      "fetched_at": "2026-12-25T08:15:01+09:00"
     }
   }
 }
