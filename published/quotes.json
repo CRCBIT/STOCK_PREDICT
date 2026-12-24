@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T08:51:01+09:00",
+  "fetched_at": "2026-12-25T08:52:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -121,6 +121,11 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:57.000+09:00"
     },
+    "NVO": {
+      "price": 39.52,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:56:04.000+09:00"
+    },
     "OKLO": {
       "price": 20.67,
       "currency": "USD",
@@ -176,20 +181,15 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:56:44.000+09:00"
     },
-    "WDC": {
-      "price": 358.93,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:25.000+09:00"
-    },
-    "NVO": {
-      "price": 39.52,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:56:04.000+09:00"
-    },
     "ETHA": {
       "price": 34.94,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:59.000+09:00"
+    },
+    "WDC": {
+      "price": 358.93,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
     "IBIT": {
       "price": 27.5,
@@ -202,7 +202,7 @@
       "rate": 1330.4,
       "mid_rate": 1329.9,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T08:51:01+09:00"
+      "fetched_at": "2026-12-25T08:52:02+09:00"
     }
   }
 }
