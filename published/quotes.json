@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T07:28:02+09:00",
+  "fetched_at": "2026-12-25T07:29:01+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -76,15 +76,15 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:58:27.000+09:00"
     },
+    "CAT": {
+      "price": 588.35,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
+    },
     "GOOGL": {
       "price": 291.73,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:38.000+09:00"
-    },
-    "IBIT": {
-      "price": 27.5,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
     "KLAC": {
       "price": 138.79,
@@ -161,6 +161,11 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:56.000+09:00"
     },
+    "STX": {
+      "price": 600.0,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:48.000+09:00"
+    },
     "TSLA": {
       "price": 392.15,
       "currency": "USD",
@@ -170,6 +175,11 @@
       "price": 347.46,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:41.000+09:00"
+    },
+    "VST": {
+      "price": 148.85,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:56:44.000+09:00"
     },
     "WDC": {
       "price": 358.93,
@@ -181,28 +191,18 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
-    "VST": {
-      "price": 148.85,
+    "IBIT": {
+      "price": 27.5,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:56:44.000+09:00"
-    },
-    "STX": {
-      "price": 600.0,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:48.000+09:00"
-    },
-    "CAT": {
-      "price": 588.35,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
     }
   },
   "fx": {
     "usdkrw": {
-      "rate": 1333.4,
-      "mid_rate": 1332.9,
+      "rate": 1332.4,
+      "mid_rate": 1331.9,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T07:28:02+09:00"
+      "fetched_at": "2026-12-25T07:29:01+09:00"
     }
   }
 }
