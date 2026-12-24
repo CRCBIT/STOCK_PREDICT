@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T08:49:01+09:00",
+  "fetched_at": "2026-12-25T08:50:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -91,25 +91,20 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:38.000+09:00"
     },
-    "IBIT": {
-      "price": 27.5,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
-    },
     "KLAC": {
       "price": 138.79,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
+    "LLY": {
+      "price": 1349.55,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:45:18.000+09:00"
+    },
     "MRK": {
       "price": 139.49,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:05.000+09:00"
-    },
-    "MRNA": {
-      "price": 248.85,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:01.000+09:00"
     },
     "MSFT": {
       "price": 465.23,
@@ -146,11 +141,6 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:56.000+09:00"
     },
-    "RAM": {
-      "price": 4.63,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:58:25.000+09:00"
-    },
     "SMR": {
       "price": 2.99,
       "currency": "USD",
@@ -186,15 +176,25 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:56:44.000+09:00"
     },
+    "MRNA": {
+      "price": 248.85,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:01.000+09:00"
+    },
     "WDC": {
       "price": 358.93,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
-    "LLY": {
-      "price": 1349.55,
+    "RAM": {
+      "price": 4.63,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:45:18.000+09:00"
+      "timestamp": "2026-12-25T06:58:25.000+09:00"
+    },
+    "IBIT": {
+      "price": 27.5,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1330.4,
       "mid_rate": 1329.9,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T08:49:01+09:00"
+      "fetched_at": "2026-12-25T08:50:02+09:00"
     }
   }
 }
