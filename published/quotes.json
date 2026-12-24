@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T07:17:02+09:00",
+  "fetched_at": "2026-12-25T07:18:01+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -81,11 +81,6 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
-    "ETHA": {
-      "price": 34.94,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
-    },
     "GOOGL": {
       "price": 291.73,
       "currency": "USD",
@@ -151,6 +146,11 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:56.000+09:00"
     },
+    "RAM": {
+      "price": 4.63,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:58:25.000+09:00"
+    },
     "SMR": {
       "price": 2.99,
       "currency": "USD",
@@ -181,20 +181,20 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:41.000+09:00"
     },
-    "VST": {
-      "price": 148.85,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:56:44.000+09:00"
-    },
     "WDC": {
       "price": 358.93,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
-    "RAM": {
-      "price": 4.63,
+    "ETHA": {
+      "price": 34.94,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:58:25.000+09:00"
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
+    },
+    "VST": {
+      "price": 148.85,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:56:44.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1333.4,
       "mid_rate": 1332.9,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T07:17:02+09:00"
+      "fetched_at": "2026-12-25T07:18:01+09:00"
     }
   }
 }
