@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T09:19:01+09:00",
+  "fetched_at": "2026-12-25T09:20:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -81,6 +81,11 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
+    "ETHA": {
+      "price": 34.94,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
+    },
     "GOOGL": {
       "price": 291.73,
       "currency": "USD",
@@ -96,6 +101,11 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:45:18.000+09:00"
     },
+    "MRK": {
+      "price": 139.49,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
+    },
     "MRNA": {
       "price": 248.85,
       "currency": "USD",
@@ -105,11 +115,6 @@
       "price": 465.23,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:38.000+09:00"
-    },
-    "MU": {
-      "price": 757.34,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:58.000+09:00"
     },
     "NVDA": {
       "price": 140.87,
@@ -166,30 +171,25 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
-    "TSM": {
-      "price": 347.46,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:41.000+09:00"
-    },
-    "ETHA": {
-      "price": 34.94,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
-    },
     "VST": {
       "price": 148.85,
       "currency": "USD",
       "timestamp": "2026-12-25T06:56:44.000+09:00"
     },
-    "MRK": {
-      "price": 139.49,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
-    },
     "WDC": {
       "price": 358.93,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
+    },
+    "TSM": {
+      "price": 347.46,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:41.000+09:00"
+    },
+    "MU": {
+      "price": 757.34,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:58.000+09:00"
     },
     "IBIT": {
       "price": 27.5,
@@ -202,7 +202,7 @@
       "rate": 1330.4,
       "mid_rate": 1329.9,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T09:19:01+09:00"
+      "fetched_at": "2026-12-25T09:20:02+09:00"
     }
   }
 }
