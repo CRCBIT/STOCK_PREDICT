@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T13:35:02+09:00",
+  "fetched_at": "2026-12-25T13:36:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -71,15 +71,10 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:51.000+09:00"
     },
-    "ASML": {
-      "price": 1343.5,
+    "ETHA": {
+      "price": 34.94,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:58:27.000+09:00"
-    },
-    "CAT": {
-      "price": 588.35,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
     "GOOGL": {
       "price": 291.73,
@@ -96,10 +91,10 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:45:18.000+09:00"
     },
-    "MRK": {
-      "price": 139.49,
+    "MRNA": {
+      "price": 248.85,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
+      "timestamp": "2026-12-25T06:59:01.000+09:00"
     },
     "MSFT": {
       "price": 465.23,
@@ -120,6 +115,11 @@
       "price": 39.52,
       "currency": "USD",
       "timestamp": "2026-12-25T06:56:04.000+09:00"
+    },
+    "OKLO": {
+      "price": 20.67,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:56:16.000+09:00"
     },
     "PFE": {
       "price": 26.72,
@@ -171,25 +171,25 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:56:44.000+09:00"
     },
+    "MRK": {
+      "price": 139.49,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
+    },
+    "ASML": {
+      "price": 1343.5,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:58:27.000+09:00"
+    },
     "WDC": {
       "price": 358.93,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
-    "MRNA": {
-      "price": 248.85,
+    "CAT": {
+      "price": 588.35,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:01.000+09:00"
-    },
-    "ETHA": {
-      "price": 34.94,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
-    },
-    "OKLO": {
-      "price": 20.67,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:56:16.000+09:00"
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
     "IBIT": {
       "price": 27.5,
@@ -202,7 +202,7 @@
       "rate": 1331.9,
       "mid_rate": 1331.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T13:35:02+09:00"
+      "fetched_at": "2026-12-25T13:36:02+09:00"
     }
   }
 }
