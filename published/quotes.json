@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T13:21:01+09:00",
+  "fetched_at": "2026-12-25T13:22:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -81,11 +81,6 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
-    "ETHA": {
-      "price": 34.94,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
-    },
     "GOOGL": {
       "price": 291.73,
       "currency": "USD",
@@ -105,6 +100,11 @@
       "price": 1349.55,
       "currency": "USD",
       "timestamp": "2026-12-25T06:45:18.000+09:00"
+    },
+    "MRK": {
+      "price": 139.49,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
     "MRNA": {
       "price": 248.85,
@@ -135,6 +135,11 @@
       "price": 20.67,
       "currency": "USD",
       "timestamp": "2026-12-25T06:56:16.000+09:00"
+    },
+    "PFE": {
+      "price": 26.72,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:33.000+09:00"
     },
     "PLTR": {
       "price": 207.36,
@@ -176,25 +181,20 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:41.000+09:00"
     },
-    "VST": {
-      "price": 148.85,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:56:44.000+09:00"
-    },
     "WDC": {
       "price": 358.93,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
-    "MRK": {
-      "price": 139.49,
+    "ETHA": {
+      "price": 34.94,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
-    "PFE": {
-      "price": 26.72,
+    "VST": {
+      "price": 148.85,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:33.000+09:00"
+      "timestamp": "2026-12-25T06:56:44.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1331.9,
       "mid_rate": 1331.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T13:21:01+09:00"
+      "fetched_at": "2026-12-25T13:22:02+09:00"
     }
   }
 }
