@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T12:40:02+09:00",
+  "fetched_at": "2026-12-25T12:41:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -71,11 +71,6 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:51.000+09:00"
     },
-    "ASML": {
-      "price": 1343.5,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:58:27.000+09:00"
-    },
     "CAT": {
       "price": 588.35,
       "currency": "USD",
@@ -130,11 +125,6 @@
       "price": 39.52,
       "currency": "USD",
       "timestamp": "2026-12-25T06:56:04.000+09:00"
-    },
-    "OKLO": {
-      "price": 20.67,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:56:16.000+09:00"
     },
     "PFE": {
       "price": 26.72,
@@ -195,6 +185,16 @@
       "price": 34.94,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:59.000+09:00"
+    },
+    "OKLO": {
+      "price": 20.67,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:56:16.000+09:00"
+    },
+    "ASML": {
+      "price": 1343.5,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:58:27.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1331.9,
       "mid_rate": 1331.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T12:40:02+09:00"
+      "fetched_at": "2026-12-25T12:41:02+09:00"
     }
   }
 }
