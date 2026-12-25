@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T09:49:02+09:00",
+  "fetched_at": "2026-12-25T09:50:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -131,11 +131,6 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:57.000+09:00"
     },
-    "NVO": {
-      "price": 39.52,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:56:04.000+09:00"
-    },
     "OKLO": {
       "price": 20.67,
       "currency": "USD",
@@ -155,6 +150,16 @@
       "price": 4.63,
       "currency": "USD",
       "timestamp": "2026-12-25T06:58:25.000+09:00"
+    },
+    "SMR": {
+      "price": 2.99,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:51.000+09:00"
+    },
+    "SNDK": {
+      "price": 87.3,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
     "SPCX": {
       "price": 154.97,
@@ -186,15 +191,10 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
-    "SMR": {
-      "price": 2.99,
+    "NVO": {
+      "price": 39.52,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:51.000+09:00"
-    },
-    "SNDK": {
-      "price": 87.3,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
+      "timestamp": "2026-12-25T06:56:04.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1330.4,
       "mid_rate": 1329.9,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T09:49:02+09:00"
+      "fetched_at": "2026-12-25T09:50:02+09:00"
     }
   }
 }
