@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T10:27:02+09:00",
+  "fetched_at": "2026-12-25T10:28:01+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -76,15 +76,15 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:58:27.000+09:00"
     },
-    "CAT": {
-      "price": 588.35,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
-    },
     "GOOGL": {
       "price": 291.73,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:38.000+09:00"
+    },
+    "IBIT": {
+      "price": 27.5,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
     "KLAC": {
       "price": 138.79,
@@ -95,11 +95,6 @@
       "price": 1349.55,
       "currency": "USD",
       "timestamp": "2026-12-25T06:45:18.000+09:00"
-    },
-    "MRK": {
-      "price": 139.49,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
     "MRNA": {
       "price": 248.85,
@@ -191,10 +186,15 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
-    "IBIT": {
-      "price": 27.5,
+    "MRK": {
+      "price": 139.49,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
+    },
+    "CAT": {
+      "price": 588.35,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1330.9,
       "mid_rate": 1330.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T10:27:02+09:00"
+      "fetched_at": "2026-12-25T10:28:01+09:00"
     }
   }
 }
