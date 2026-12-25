@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T13:39:01+09:00",
+  "fetched_at": "2026-12-25T13:40:01+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -76,6 +76,11 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:58:27.000+09:00"
     },
+    "CAT": {
+      "price": 588.35,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
+    },
     "GOOGL": {
       "price": 291.73,
       "currency": "USD",
@@ -86,10 +91,10 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
-    "LLY": {
-      "price": 1349.55,
+    "KLAC": {
+      "price": 138.79,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:45:18.000+09:00"
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
     "MRNA": {
       "price": 248.85,
@@ -171,11 +176,6 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:56:44.000+09:00"
     },
-    "WDC": {
-      "price": 358.93,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:25.000+09:00"
-    },
     "ETHA": {
       "price": 34.94,
       "currency": "USD",
@@ -186,15 +186,15 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
-    "CAT": {
-      "price": 588.35,
+    "LLY": {
+      "price": 1349.55,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
+      "timestamp": "2026-12-25T06:45:18.000+09:00"
     },
-    "KLAC": {
-      "price": 138.79,
+    "WDC": {
+      "price": 358.93,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
+      "timestamp": "2026-12-25T06:59:25.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1331.9,
       "mid_rate": 1331.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T13:39:01+09:00"
+      "fetched_at": "2026-12-25T13:40:01+09:00"
     }
   }
 }
