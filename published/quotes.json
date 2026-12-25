@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T15:54:01+09:00",
+  "fetched_at": "2026-12-25T15:55:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -56,10 +56,10 @@
       "currency": "KRW",
       "timestamp": "2026-12-24T19:59:58.000+09:00"
     },
-    "AMAT": {
-      "price": 297.19,
+    "AAPL": {
+      "price": 345.53,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:08.000+09:00"
+      "timestamp": "2026-12-25T06:59:51.000+09:00"
     },
     "AMD": {
       "price": 479.5,
@@ -70,11 +70,6 @@
       "price": 1343.5,
       "currency": "USD",
       "timestamp": "2026-12-25T06:58:27.000+09:00"
-    },
-    "CAT": {
-      "price": 588.35,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
     "GOOGL": {
       "price": 291.73,
@@ -141,6 +136,11 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:58:25.000+09:00"
     },
+    "SMR": {
+      "price": 2.99,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:51.000+09:00"
+    },
     "SNDK": {
       "price": 87.3,
       "currency": "USD",
@@ -176,20 +176,20 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
-    "SMR": {
-      "price": 2.99,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:51.000+09:00"
-    },
     "ETHA": {
       "price": 34.94,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
-    "AAPL": {
-      "price": 345.53,
+    "CAT": {
+      "price": 588.35,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:51.000+09:00"
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
+    },
+    "AMAT": {
+      "price": 297.19,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:08.000+09:00"
     },
     "IBIT": {
       "price": 27.5,
@@ -202,7 +202,7 @@
       "rate": 1331.9,
       "mid_rate": 1331.4,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T15:54:01+09:00"
+      "fetched_at": "2026-12-25T15:55:02+09:00"
     }
   }
 }
