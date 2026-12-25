@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T16:39:02+09:00",
+  "fetched_at": "2026-12-25T16:40:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -60,6 +60,11 @@
       "price": 345.53,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:51.000+09:00"
+    },
+    "AMAT": {
+      "price": 297.19,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:08.000+09:00"
     },
     "AMD": {
       "price": 479.5,
@@ -141,6 +146,11 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:58:25.000+09:00"
     },
+    "SMR": {
+      "price": 2.99,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:51.000+09:00"
+    },
     "SNDK": {
       "price": 87.3,
       "currency": "USD",
@@ -176,20 +186,10 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
-    "SMR": {
-      "price": 2.99,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:51.000+09:00"
-    },
     "ETHA": {
       "price": 34.94,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:59.000+09:00"
-    },
-    "AMAT": {
-      "price": 297.19,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:08.000+09:00"
     },
     "IBIT": {
       "price": 27.5,
@@ -202,7 +202,7 @@
       "rate": 1333.1,
       "mid_rate": 1332.6,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T16:39:02+09:00"
+      "fetched_at": "2026-12-25T16:40:02+09:00"
     }
   }
 }
