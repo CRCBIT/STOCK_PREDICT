@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T09:32:02+09:00",
+  "fetched_at": "2026-12-25T09:33:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -76,10 +76,20 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:58:27.000+09:00"
     },
+    "ETHA": {
+      "price": 34.94,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
+    },
     "GOOGL": {
       "price": 291.73,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:38.000+09:00"
+    },
+    "KLAC": {
+      "price": 138.79,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
     "LLY": {
       "price": 1349.55,
@@ -115,6 +125,11 @@
       "price": 39.52,
       "currency": "USD",
       "timestamp": "2026-12-25T06:56:04.000+09:00"
+    },
+    "OKLO": {
+      "price": 20.67,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:56:16.000+09:00"
     },
     "PFE": {
       "price": 26.72,
@@ -171,16 +186,6 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
-    "ETHA": {
-      "price": 34.94,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
-    },
-    "OKLO": {
-      "price": 20.67,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:56:16.000+09:00"
-    },
     "CAT": {
       "price": 588.35,
       "currency": "USD",
@@ -190,11 +195,6 @@
       "price": 27.5,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:59.000+09:00"
-    },
-    "KLAC": {
-      "price": 138.79,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1330.4,
       "mid_rate": 1329.9,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T09:32:02+09:00"
+      "fetched_at": "2026-12-25T09:33:02+09:00"
     }
   }
 }
