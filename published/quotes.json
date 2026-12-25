@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T10:15:02+09:00",
+  "fetched_at": "2026-12-25T10:16:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -61,6 +61,11 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:51.000+09:00"
     },
+    "AMAT": {
+      "price": 297.19,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:08.000+09:00"
+    },
     "AMD": {
       "price": 479.5,
       "currency": "USD",
@@ -76,20 +81,10 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
-    "ETHA": {
-      "price": 34.94,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
-    },
     "GOOGL": {
       "price": 291.73,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:38.000+09:00"
-    },
-    "IBIT": {
-      "price": 27.5,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
     "KLAC": {
       "price": 138.79,
@@ -100,11 +95,6 @@
       "price": 1349.55,
       "currency": "USD",
       "timestamp": "2026-12-25T06:45:18.000+09:00"
-    },
-    "MRK": {
-      "price": 139.49,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
     },
     "MRNA": {
       "price": 248.85,
@@ -166,6 +156,11 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:56.000+09:00"
     },
+    "STX": {
+      "price": 600.0,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:48.000+09:00"
+    },
     "TSLA": {
       "price": 392.15,
       "currency": "USD",
@@ -186,15 +181,20 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
-    "STX": {
-      "price": 600.0,
+    "ETHA": {
+      "price": 34.94,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:48.000+09:00"
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
-    "AMAT": {
-      "price": 297.19,
+    "MRK": {
+      "price": 139.49,
       "currency": "USD",
-      "timestamp": "2026-12-25T06:59:08.000+09:00"
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
+    },
+    "IBIT": {
+      "price": 27.5,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
     }
   },
   "fx": {
@@ -202,7 +202,7 @@
       "rate": 1330.4,
       "mid_rate": 1329.9,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T10:15:02+09:00"
+      "fetched_at": "2026-12-25T10:16:02+09:00"
     }
   }
 }
