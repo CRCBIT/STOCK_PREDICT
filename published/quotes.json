@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T11:46:01+09:00",
+  "fetched_at": "2026-12-25T11:47:02+09:00",
   "quotes": {
     "000660": {
       "price": 1174000.0,
@@ -76,20 +76,10 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:58:27.000+09:00"
     },
-    "CAT": {
-      "price": 588.35,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:05.000+09:00"
-    },
     "GOOGL": {
       "price": 291.73,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:38.000+09:00"
-    },
-    "IBIT": {
-      "price": 27.5,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:59:59.000+09:00"
     },
     "KLAC": {
       "price": 138.79,
@@ -125,6 +115,11 @@
       "price": 140.87,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:57.000+09:00"
+    },
+    "NVO": {
+      "price": 39.52,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:56:04.000+09:00"
     },
     "OKLO": {
       "price": 20.67,
@@ -186,13 +181,18 @@
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:25.000+09:00"
     },
-    "NVO": {
-      "price": 39.52,
-      "currency": "USD",
-      "timestamp": "2026-12-25T06:56:04.000+09:00"
-    },
     "ETHA": {
       "price": 34.94,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:59.000+09:00"
+    },
+    "CAT": {
+      "price": 588.35,
+      "currency": "USD",
+      "timestamp": "2026-12-25T06:59:05.000+09:00"
+    },
+    "IBIT": {
+      "price": 27.5,
       "currency": "USD",
       "timestamp": "2026-12-25T06:59:59.000+09:00"
     }
@@ -202,7 +202,7 @@
       "rate": 1331.4,
       "mid_rate": 1330.9,
       "basis_point": 4.0,
-      "fetched_at": "2026-12-25T11:46:01+09:00"
+      "fetched_at": "2026-12-25T11:47:02+09:00"
     }
   }
 }
